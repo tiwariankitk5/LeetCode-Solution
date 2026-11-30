@@ -230,6 +230,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | ------- | ------- |
 | [0015-3sum](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0015-3sum/) | Medium |
 | [0047-permutations-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0047-permutations-ii) |
+| [0242-valid-anagram](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
@@ -321,6 +322,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0076-minimum-window-substring](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0126-word-ladder-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0126-word-ladder-ii/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0131-palindrome-partitioning) |
+| [0242-valid-anagram](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0556-next-greater-element-iii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0556-next-greater-element-iii/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -339,6 +341,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0030-substring-with-concatenation-of-all-words](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0076-minimum-window-substring](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0126-word-ladder-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0126-word-ladder-ii/) | Hard |
+| [0242-valid-anagram](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0480-sliding-window-median](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0480-sliding-window-median) |
 | [0705-design-hashset](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0705-design-hashset/) | Easy |
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
