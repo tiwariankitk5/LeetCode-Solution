@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 56 |
+| Problems tracked | 57 |
 | Easy | 13 |
-| Medium | 28 |
+| Medium | 29 |
 | Hard | 15 |
 
 ## Problem Index
+
 
 
 
@@ -128,6 +129,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 1267 | [1267-count-servers-that-communicate](./1267-count-servers-that-communicate/README.md) | Medium | — |
 | 1305 | [1305-all-elements-in-two-binary-search-trees](./1305-all-elements-in-two-binary-search-trees/README.md) | Medium | — |
 | 1352 | [1352-product-of-the-last-k-numbers](./1352-product-of-the-last-k-numbers/README.md) | Medium | — |
+| 1357 | [1357-apply-discount-every-n-orders](./1357-apply-discount-every-n-orders/README.md) | Medium | — |
 | 1385 | [1385-find-the-distance-value-between-two-arrays](./1385-find-the-distance-value-between-two-arrays/README.md) | Easy | — |
 | 1524 | [1524-number-of-sub-arrays-with-odd-sum](./1524-number-of-sub-arrays-with-odd-sum/README.md) | Medium | — |
 | 1606 | [1606-find-servers-that-handled-most-number-of-requests](./1606-find-servers-that-handled-most-number-of-requests/README.md) | Hard | — |
