@@ -1,6 +1,6 @@
 {
   "leetcode": {
-    "easy": 14,
+    "easy": 15,
     "hard": 15,
     "medium": 29,
     "shas": {
@@ -142,6 +142,6 @@
         "difficulty": "medium"
       }
     },
-    "solved": 58
+    "solved": 59
   }
 }
