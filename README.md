@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 61 |
+| Problems tracked | 62 |
 | Easy | 15 |
 | Medium | 31 |
-| Hard | 15 |
+| Hard | 16 |
 
 ## Problem Index
+
 
 
 
@@ -122,6 +123,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0110 | [0110-balanced-binary-tree](./0110-balanced-binary-tree/README.md) | Easy | — |
 | 0126 | [0126-word-ladder-ii](./0126-word-ladder-ii/README.md) | Hard | — |
 | 0131 | [0131-palindrome-partitioning](./0131-palindrome-partitioning/README.md) | Medium | — |
+| 0132 | [0132-palindrome-partitioning-ii](./0132-palindrome-partitioning-ii/README.md) | Hard | — |
 | 0139 | [0139-word-break](./0139-word-break/README.md) | Medium | — |
 | 0206 | [0206-reverse-linked-list](./0206-reverse-linked-list/README.md) | Easy | — |
 | 0232 | [0232-implement-queue-using-stacks](./0232-implement-queue-using-stacks/README.md) | Easy | — |
