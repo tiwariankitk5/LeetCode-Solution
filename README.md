@@ -209,6 +209,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1670-design-front-middle-back-queue](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1670-design-front-middle-back-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [1929-concatenation-of-array](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2747-count-zero-request-servers) |
@@ -458,6 +459,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
+| [1929-concatenation-of-array](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Ordered Set
 |  |
