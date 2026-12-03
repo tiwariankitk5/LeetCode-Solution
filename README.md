@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 63 |
+| Problems tracked | 64 |
 | Easy | 16 |
 | Medium | 31 |
-| Hard | 16 |
+| Hard | 17 |
 
 ## Problem Index
+
 
 
 
@@ -144,6 +145,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0951 | [0951-flip-equivalent-binary-trees](./0951-flip-equivalent-binary-trees/README.md) | Medium | — |
 | 1021 | [1021-remove-outermost-parentheses](./1021-remove-outermost-parentheses/README.md) | Easy | — |
 | 1201 | [1201-ugly-number-iii](./1201-ugly-number-iii/README.md) | Medium | — |
+| 1203 | [1203-sort-items-by-groups-respecting-dependencies](./1203-sort-items-by-groups-respecting-dependencies/README.md) | Hard | — |
 | 1267 | [1267-count-servers-that-communicate](./1267-count-servers-that-communicate/README.md) | Medium | — |
 | 1305 | [1305-all-elements-in-two-binary-search-trees](./1305-all-elements-in-two-binary-search-trees/README.md) | Medium | — |
 | 1352 | [1352-product-of-the-last-k-numbers](./1352-product-of-the-last-k-numbers/README.md) | Medium | — |
