@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 64 |
-| Easy | 16 |
+| Problems tracked | 65 |
+| Easy | 17 |
 | Medium | 31 |
 | Hard | 17 |
 
 ## Problem Index
+
 
 
 
@@ -155,6 +156,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 1524 | [1524-number-of-sub-arrays-with-odd-sum](./1524-number-of-sub-arrays-with-odd-sum/README.md) | Medium | — |
 | 1606 | [1606-find-servers-that-handled-most-number-of-requests](./1606-find-servers-that-handled-most-number-of-requests/README.md) | Hard | — |
 | 1670 | [1670-design-front-middle-back-queue](./1670-design-front-middle-back-queue/README.md) | Medium | — |
+| 1791 | [1791-find-center-of-star-graph](./1791-find-center-of-star-graph/README.md) | Easy | — |
 | 1823 | [1823-find-the-winner-of-the-circular-game](./1823-find-the-winner-of-the-circular-game/README.md) | Medium | — |
 | 1929 | [1929-concatenation-of-array](./1929-concatenation-of-array/README.md) | Easy | — |
 | 1944 | [1944-number-of-visible-people-in-a-queue](./1944-number-of-visible-people-in-a-queue/README.md) | Hard | — |
