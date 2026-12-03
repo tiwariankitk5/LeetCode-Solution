@@ -450,6 +450,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0407-trapping-rain-water-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0407-trapping-rain-water-ii/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
+| [2608-shortest-cycle-in-a-graph](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2608-shortest-cycle-in-a-graph) |
 | [3372-maximize-the-number-of-target-nodes-after-connecting-trees-i](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i/) | Medium |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 ## Graph Theory
@@ -458,6 +459,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0310-minimum-height-trees](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0310-minimum-height-trees) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1791-find-center-of-star-graph) |
+| [2608-shortest-cycle-in-a-graph](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2608-shortest-cycle-in-a-graph) |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 ## Topological Sort
 |  |
