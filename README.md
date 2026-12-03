@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 66 |
+| Problems tracked | 67 |
 | Easy | 17 |
-| Medium | 31 |
+| Medium | 32 |
 | Hard | 18 |
 
 ## Problem Index
+
 
 
 
@@ -144,6 +145,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0480 | [0480-sliding-window-median](./0480-sliding-window-median/README.md) | Hard | — |
 | 0503 | [0503-next-greater-element-ii](./0503-next-greater-element-ii/README.md) | Medium | — |
 | 0556 | [0556-next-greater-element-iii](./0556-next-greater-element-iii/README.md) | Medium | — |
+| 0560 | [0560-subarray-sum-equals-k](./0560-subarray-sum-equals-k/README.md) | Medium | — |
 | 0705 | [0705-design-hashset](./0705-design-hashset/README.md) | Easy | — |
 | 0823 | [0823-binary-trees-with-factors](./0823-binary-trees-with-factors/README.md) | Medium | — |
 | 0894 | [0894-all-possible-full-binary-trees](./0894-all-possible-full-binary-trees/README.md) | Medium | — |
