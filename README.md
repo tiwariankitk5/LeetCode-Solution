@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 65 |
+| Problems tracked | 66 |
 | Easy | 17 |
 | Medium | 31 |
-| Hard | 17 |
+| Hard | 18 |
 
 ## Problem Index
+
 
 
 
@@ -163,6 +164,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 1944 | [1944-number-of-visible-people-in-a-queue](./1944-number-of-visible-people-in-a-queue/README.md) | Hard | — |
 | 2243 | [2243-calculate-digit-sum-of-a-string](./2243-calculate-digit-sum-of-a-string/README.md) | Easy | — |
 | 2567 | [2567-minimum-score-by-changing-two-elements](./2567-minimum-score-by-changing-two-elements/README.md) | Medium | — |
+| 2608 | [2608-shortest-cycle-in-a-graph](./2608-shortest-cycle-in-a-graph/README.md) | Hard | — |
 | 2747 | [2747-count-zero-request-servers](./2747-count-zero-request-servers/README.md) | Medium | — |
 | 2911 | [2911-minimum-changes-to-make-k-semi-palindromes](./2911-minimum-changes-to-make-k-semi-palindromes/README.md) | Hard | — |
 | 2914 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](./2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | Medium | — |
