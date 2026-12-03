@@ -211,6 +211,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0480-sliding-window-median](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0480-sliding-window-median) |
 | [0503-next-greater-element-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0560-subarray-sum-equals-k](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0705-design-hashset/) | Easy |
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
 | [1267-count-servers-that-communicate](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
@@ -377,6 +378,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0139-word-break](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0480-sliding-window-median](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0480-sliding-window-median) |
+| [0560-subarray-sum-equals-k](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0705-design-hashset/) | Easy |
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
 | [1357-apply-discount-every-n-orders](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -527,6 +529,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3364-minimum-positive-sum-subarray) |
