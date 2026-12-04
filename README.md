@@ -224,6 +224,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0560-subarray-sum-equals-k](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0705-design-hashset/) | Easy |
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
+| [0939-minimum-area-rectangle](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -272,6 +273,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0242-valid-anagram](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
+| [0939-minimum-area-rectangle](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -337,6 +339,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0556-next-greater-element-iii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0556-next-greater-element-iii/) | Medium |
+| [0939-minimum-area-rectangle](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1201-ugly-number-iii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -395,6 +398,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0560-subarray-sum-equals-k](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [0705-design-hashset](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0705-design-hashset/) | Easy |
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
+| [0939-minimum-area-rectangle](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0939-minimum-area-rectangle/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -606,4 +610,8 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Geometry
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0939-minimum-area-rectangle](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0939-minimum-area-rectangle/) | Medium |
 <!---LeetCode Topics End-->
