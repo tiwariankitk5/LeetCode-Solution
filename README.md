@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 71 |
+| Problems tracked | 72 |
 | Easy | 18 |
 | Medium | 34 |
-| Hard | 19 |
+| Hard | 20 |
 
 ## Problem Index
+
 
 
 
@@ -138,6 +139,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0034 | [0034-find-first-and-last-position-of-element-in-sorted-array](./0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | — |
 | 0042 | [0042-trapping-rain-water](./0042-trapping-rain-water/README.md) | Hard | — |
 | 0047 | [0047-permutations-ii](./0047-permutations-ii/README.md) | Medium | — |
+| 0051 | [0051-n-queens](./0051-n-queens/README.md) | Hard | — |
 | 0061 | [0061-rotate-list](./0061-rotate-list/README.md) | Medium | — |
 | 0070 | [0070-climbing-stairs](./0070-climbing-stairs/README.md) | Easy | — |
 | 0076 | [0076-minimum-window-substring](./0076-minimum-window-substring/README.md) | Hard | — |
