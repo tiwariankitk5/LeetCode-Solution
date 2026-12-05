@@ -222,6 +222,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0042-trapping-rain-water](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0042-trapping-rain-water) |
 | [0047-permutations-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0051-n-queens/) | Hard |
 | [0085-maximal-rectangle](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0085-maximal-rectangle/) | Hard |
 | [0139-word-break](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0139-word-break) |
 | [0407-trapping-rain-water-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0407-trapping-rain-water-ii/) | Hard |
@@ -393,6 +394,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0047-permutations-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0051-n-queens/) | Hard |
 | [0126-word-ladder-ii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0126-word-ladder-ii/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0131-palindrome-partitioning) |
 ## Hash Table
@@ -625,4 +627,8 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0939-minimum-area-rectangle](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0939-minimum-area-rectangle/) | Medium |
+## Algorithm X
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0051-n-queens](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0051-n-queens/) | Hard |
 <!---LeetCode Topics End-->
