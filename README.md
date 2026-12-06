@@ -247,6 +247,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [1823-find-the-winner-of-the-circular-game](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1929-concatenation-of-array](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -480,6 +481,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1267-count-servers-that-communicate) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3372-maximize-the-number-of-target-nodes-after-connecting-trees-i](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/3372-maximize-the-number-of-target-nodes-after-connecting-trees-i/) | Medium |
 ## Breadth-First Search
@@ -499,6 +501,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0310-minimum-height-trees](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0310-minimum-height-trees) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1791-find-center-of-star-graph) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2608-shortest-cycle-in-a-graph](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2608-shortest-cycle-in-a-graph) |
 | [3924-minimum-threshold-path-with-limited-heavy-edges](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3924-minimum-threshold-path-with-limited-heavy-edges) |
 ## Topological Sort
@@ -634,4 +637,16 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0051-n-queens](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0051-n-queens/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
