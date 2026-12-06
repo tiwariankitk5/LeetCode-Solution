@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 72 |
+| Problems tracked | 73 |
 | Easy | 18 |
 | Medium | 34 |
-| Hard | 20 |
+| Hard | 21 |
 
 ## Problem Index
+
 
 
 
@@ -181,6 +182,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 1823 | [1823-find-the-winner-of-the-circular-game](./1823-find-the-winner-of-the-circular-game/README.md) | Medium | — |
 | 1929 | [1929-concatenation-of-array](./1929-concatenation-of-array/README.md) | Easy | — |
 | 1944 | [1944-number-of-visible-people-in-a-queue](./1944-number-of-visible-people-in-a-queue/README.md) | Hard | — |
+| 2097 | [2097-valid-arrangement-of-pairs](./2097-valid-arrangement-of-pairs/README.md) | Hard | — |
 | 2243 | [2243-calculate-digit-sum-of-a-string](./2243-calculate-digit-sum-of-a-string/README.md) | Easy | — |
 | 2567 | [2567-minimum-score-by-changing-two-elements](./2567-minimum-score-by-changing-two-elements/README.md) | Medium | — |
 | 2608 | [2608-shortest-cycle-in-a-graph](./2608-shortest-cycle-in-a-graph/README.md) | Hard | — |

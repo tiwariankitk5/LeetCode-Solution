@@ -1,7 +1,7 @@
 {
   "leetcode": {
     "easy": 18,
-    "hard": 20,
+    "hard": 21,
     "medium": 34,
     "shas": {
       "0015-3sum": {
@@ -205,6 +205,6 @@
         "difficulty": "medium"
       }
     },
-    "solved": 72
+    "solved": 73
   }
 }
