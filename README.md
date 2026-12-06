@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 75 |
+| Problems tracked | 76 |
 | Easy | 19 |
-| Medium | 34 |
+| Medium | 35 |
 | Hard | 22 |
 
 ## Problem Index
+
 
 
 
@@ -152,6 +153,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0076 | [0076-minimum-window-substring](./0076-minimum-window-substring/README.md) | Hard | — |
 | 0083 | [0083-remove-duplicates-from-sorted-list](./0083-remove-duplicates-from-sorted-list/README.md) | Easy | — |
 | 0085 | [0085-maximal-rectangle](./0085-maximal-rectangle/README.md) | Hard | — |
+| 0097 | [0097-interleaving-string](./0097-interleaving-string/README.md) | Medium | — |
 | 0110 | [0110-balanced-binary-tree](./0110-balanced-binary-tree/README.md) | Easy | — |
 | 0126 | [0126-word-ladder-ii](./0126-word-ladder-ii/README.md) | Hard | — |
 | 0131 | [0131-palindrome-partitioning](./0131-palindrome-partitioning/README.md) | Medium | — |
