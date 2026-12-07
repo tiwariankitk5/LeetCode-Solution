@@ -346,6 +346,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0823-binary-trees-with-factors](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0823-binary-trees-with-factors) |
 | [0894-all-possible-full-binary-trees](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0894-all-possible-full-binary-trees/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -402,6 +403,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0242-valid-anagram](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0242-valid-anagram/) | Easy |
 | [0556-next-greater-element-iii](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/0556-next-greater-element-iii/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
@@ -570,6 +572,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Segment Tree
