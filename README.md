@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 77 |
+| Problems tracked | 78 |
 | Easy | 19 |
-| Medium | 36 |
+| Medium | 37 |
 | Hard | 22 |
 
 ## Problem Index
+
 
 
 
@@ -165,6 +166,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0206 | [0206-reverse-linked-list](./0206-reverse-linked-list/README.md) | Easy | — |
 | 0232 | [0232-implement-queue-using-stacks](./0232-implement-queue-using-stacks/README.md) | Easy | — |
 | 0242 | [0242-valid-anagram](./0242-valid-anagram/README.md) | Easy | — |
+| 0304 | [0304-range-sum-query-2d-immutable](./0304-range-sum-query-2d-immutable/README.md) | Medium | — |
 | 0310 | [0310-minimum-height-trees](./0310-minimum-height-trees/README.md) | Medium | — |
 | 0407 | [0407-trapping-rain-water-ii](./0407-trapping-rain-water-ii/README.md) | Hard | — |
 | 0453 | [0453-minimum-moves-to-equal-array-elements](./0453-minimum-moves-to-equal-array-elements/README.md) | Medium | — |
