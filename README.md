@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 78 |
+| Problems tracked | 79 |
 | Easy | 19 |
-| Medium | 37 |
+| Medium | 38 |
 | Hard | 22 |
 
 ## Problem Index
+
 
 
 
@@ -174,6 +175,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0462 | [0462-minimum-moves-to-equal-array-elements-ii](./0462-minimum-moves-to-equal-array-elements-ii/README.md) | Medium | — |
 | 0480 | [0480-sliding-window-median](./0480-sliding-window-median/README.md) | Hard | — |
 | 0503 | [0503-next-greater-element-ii](./0503-next-greater-element-ii/README.md) | Medium | — |
+| 0523 | [0523-continuous-subarray-sum](./0523-continuous-subarray-sum/README.md) | Medium | — |
 | 0556 | [0556-next-greater-element-iii](./0556-next-greater-element-iii/README.md) | Medium | — |
 | 0560 | [0560-subarray-sum-equals-k](./0560-subarray-sum-equals-k/README.md) | Medium | — |
 | 0705 | [0705-design-hashset](./0705-design-hashset/README.md) | Easy | — |

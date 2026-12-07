@@ -2,7 +2,7 @@
   "leetcode": {
     "easy": 19,
     "hard": 22,
-    "medium": 37,
+    "medium": 38,
     "shas": {
       "0015-3sum": {
         "README.md": "84e5854cd32cb65d06da712e6329d17566651913"
@@ -224,6 +224,6 @@
         "difficulty": "medium"
       }
     },
-    "solved": 78
+    "solved": 79
   }
 }
