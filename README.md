@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 76 |
+| Problems tracked | 77 |
 | Easy | 19 |
-| Medium | 35 |
+| Medium | 36 |
 | Hard | 22 |
 
 ## Problem Index
+
 
 
 
@@ -191,6 +192,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 1823 | [1823-find-the-winner-of-the-circular-game](./1823-find-the-winner-of-the-circular-game/README.md) | Medium | — |
 | 1929 | [1929-concatenation-of-array](./1929-concatenation-of-array/README.md) | Easy | — |
 | 1944 | [1944-number-of-visible-people-in-a-queue](./1944-number-of-visible-people-in-a-queue/README.md) | Hard | — |
+| 2086 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Medium | — |
 | 2097 | [2097-valid-arrangement-of-pairs](./2097-valid-arrangement-of-pairs/README.md) | Hard | — |
 | 2243 | [2243-calculate-digit-sum-of-a-string](./2243-calculate-digit-sum-of-a-string/README.md) | Easy | — |
 | 2567 | [2567-minimum-score-by-changing-two-elements](./2567-minimum-score-by-changing-two-elements/README.md) | Medium | — |
