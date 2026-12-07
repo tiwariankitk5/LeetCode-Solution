@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 80 |
-| Easy | 20 |
+| Problems tracked | 81 |
+| Easy | 21 |
 | Medium | 38 |
 | Hard | 22 |
 
 ## Problem Index
+
 
 
 
@@ -152,6 +153,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 0015 | [0015-3sum](./0015-3sum/README.md) | Medium | — |
 | 0023 | [0023-merge-k-sorted-lists](./0023-merge-k-sorted-lists/README.md) | Hard | — |
 | 0027 | [0027-remove-element](./0027-remove-element/README.md) | Easy | — |
+| 0028 | [0028-find-the-index-of-the-first-occurrence-in-a-string](./0028-find-the-index-of-the-first-occurrence-in-a-string/README.md) | Easy | — |
 | 0030 | [0030-substring-with-concatenation-of-all-words](./0030-substring-with-concatenation-of-all-words/README.md) | Hard | — |
 | 0034 | [0034-find-first-and-last-position-of-element-in-sorted-array](./0034-find-first-and-last-position-of-element-in-sorted-array/README.md) | Medium | — |
 | 0041 | [0041-first-missing-positive](./0041-first-missing-positive/README.md) | Hard | — |
