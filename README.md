@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 81 |
+| Problems tracked | 82 |
 | Easy | 21 |
-| Medium | 38 |
+| Medium | 39 |
 | Hard | 22 |
 
 ## Problem Index
+
 
 
 
@@ -208,6 +209,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 2086 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | Medium | — |
 | 2097 | [2097-valid-arrangement-of-pairs](./2097-valid-arrangement-of-pairs/README.md) | Hard | — |
 | 2243 | [2243-calculate-digit-sum-of-a-string](./2243-calculate-digit-sum-of-a-string/README.md) | Easy | — |
+| 2256 | [2256-minimum-average-difference](./2256-minimum-average-difference/README.md) | Medium | — |
 | 2567 | [2567-minimum-score-by-changing-two-elements](./2567-minimum-score-by-changing-two-elements/README.md) | Medium | — |
 | 2608 | [2608-shortest-cycle-in-a-graph](./2608-shortest-cycle-in-a-graph/README.md) | Hard | — |
 | 2747 | [2747-count-zero-request-servers](./2747-count-zero-request-servers/README.md) | Medium | — |
