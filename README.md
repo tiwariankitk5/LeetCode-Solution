@@ -278,6 +278,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [1929-concatenation-of-array](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1929-concatenation-of-array) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2256-minimum-average-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -616,6 +617,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | [0560-subarray-sum-equals-k](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/0560-subarray-sum-equals-k) |
 | [1352-product-of-the-last-k-numbers](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/tiwariankitk5/LeetCode-Solution/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/tiwariankitk5/LeetCode-Solution/tree/master/3364-minimum-positive-sum-subarray) |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
