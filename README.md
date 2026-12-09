@@ -13,12 +13,13 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 
 | Metric | Current |
 |---|---:|
-| Problems tracked | 83 |
+| Problems tracked | 84 |
 | Easy | 21 |
 | Medium | 40 |
-| Hard | 22 |
+| Hard | 23 |
 
 ## Problem Index
+
 
 
 
@@ -214,6 +215,7 @@ My Java DSA practice repository. I solve LeetCode problems to strengthen data st
 | 2097 | [2097-valid-arrangement-of-pairs](./2097-valid-arrangement-of-pairs/README.md) | Hard | — |
 | 2243 | [2243-calculate-digit-sum-of-a-string](./2243-calculate-digit-sum-of-a-string/README.md) | Easy | — |
 | 2256 | [2256-minimum-average-difference](./2256-minimum-average-difference/README.md) | Medium | — |
+| 2301 | [2301-match-substring-after-replacement](./2301-match-substring-after-replacement/README.md) | Hard | — |
 | 2567 | [2567-minimum-score-by-changing-two-elements](./2567-minimum-score-by-changing-two-elements/README.md) | Medium | — |
 | 2608 | [2608-shortest-cycle-in-a-graph](./2608-shortest-cycle-in-a-graph/README.md) | Hard | — |
 | 2747 | [2747-count-zero-request-servers](./2747-count-zero-request-servers/README.md) | Medium | — |
